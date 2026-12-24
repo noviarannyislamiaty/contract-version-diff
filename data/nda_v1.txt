@@ -1,0 +1,23 @@
+MUTUAL NON-DISCLOSURE AGREEMENT - Version 1
+
+This synthetic Mutual Non-Disclosure Agreement is made between Harrowgate & Pell Legal Ops Ltd and Brindlecourt Analytics Pte (both fictional).
+
+1. Purpose. The parties wish to exchange Confidential Information solely to evaluate a potential data analytics engagement (the "Purpose").
+
+2. Confidential Information. Confidential Information means all technical, commercial and financial information disclosed by a party, whether orally or in writing, that is marked confidential or would reasonably be understood to be confidential.
+
+3. Exclusions. Confidential Information does not include information that is or becomes public through no fault of the receiving party, or that was lawfully known to the receiving party before disclosure.
+
+4. Obligations. The receiving party shall protect the Confidential Information using at least the same degree of care it uses for its own confidential information, and in no event less than reasonable care.
+
+5. Permitted Disclosure. The receiving party may disclose Confidential Information to its employees and professional advisers who need to know it for the Purpose and are bound by equivalent obligations.
+
+6. Return of Materials. Upon written request, the receiving party shall return or destroy all Confidential Information within thirty (30) days and certify the destruction in writing.
+
+7. Term. This Agreement remains in force for two (2) years from 15 January 2026, and the confidentiality obligations survive for five (5) years after expiry.
+
+8. No Licence. Nothing in this Agreement grants either party any licence or right in the other party's intellectual property.
+
+9. Remedies. Each party acknowledges that damages may not be an adequate remedy and that the disclosing party is entitled to seek injunctive relief.
+
+10. Governing Law. This Agreement is governed by the laws of England and Wales, and the courts of London shall have exclusive jurisdiction.

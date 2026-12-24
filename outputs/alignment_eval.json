@@ -1,0 +1,23 @@
+{
+  "msa": {
+    "clauses_old": 17,
+    "clauses_new": 17,
+    "alignment_correct": 17,
+    "alignment_total": 17,
+    "end_to_end_ms": 21.9
+  },
+  "nda": {
+    "clauses_old": 11,
+    "clauses_new": 11,
+    "alignment_correct": 11,
+    "alignment_total": 11,
+    "end_to_end_ms": 9.0
+  },
+  "synthetic_msa_variants": {
+    "seeds": 50,
+    "hungarian_tfidf_mean_accuracy": 1.0,
+    "hungarian_tfidf_min_accuracy": 1.0,
+    "naive_by_number_mean_accuracy": 0.5437,
+    "mean_align_ms": 3.51
+  }
+}

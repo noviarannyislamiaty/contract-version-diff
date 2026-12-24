@@ -1,0 +1,9 @@
+numpy
+scipy
+scikit-learn
+matplotlib
+fastapi
+httpx
+pydantic
+pytest
+python-docx  # optional: only needed for .docx input (docx tests are skipped without it)

@@ -1,0 +1,1164 @@
+{
+  "title": "Master Services Agreement v1 vs v2",
+  "perspective": "customer",
+  "tool": {
+    "name": "contract-version-diff",
+    "version": "1.0.0"
+  },
+  "meta": {
+    "old_file": "msa_v1.md",
+    "new_file": "msa_v2.md",
+    "generated_utc": "2026-12-23T07:03:52Z",
+    "threshold": 0.3
+  },
+  "clause_counts": {
+    "old": 17,
+    "new": 17
+  },
+  "summary": {
+    "headline": "Master Services Agreement v1 vs v2: 10 of 18 clauses changed (8 modified, 1 added, 1 deleted, 0 moved only). 3 critical and 6 high-materiality changes from the customer perspective.",
+    "top_changes": [
+      "§4 Fees and Payment was modified (+6/-6 words). Payment period shortened: forty-five (45) days -> fifteen (15) days; Fee increased: USD 120,000 -> USD 132,000; Payment moved to in advance.",
+      "§3 Term was modified (+32/-8 words). Automatic renewal language introduced; Date changed: 1 March 2026 -> 1 April 2026.",
+      "§9→§10 Limitation of Liability was modified (+5/-5 words). Cap amount reduced: USD 500,000 -> USD 250,000; Duration changed: twelve (12) months -> six (6) months.",
+      "§13 (removed) Insurance was deleted. Insurance obligation deleted.",
+      "§14 Governing Law was modified (+3/-5 words). Governing law changed: New York -> Delaware."
+    ],
+    "playbook_flags": [
+      "Auto-renewal added",
+      "Breach notice window extended",
+      "Confidentiality term reduced",
+      "Fees increased",
+      "Governing law / forum changed",
+      "Insurance obligation removed",
+      "Liability cap reduced",
+      "Non-solicitation added",
+      "Payment terms shortened",
+      "Termination notice reduced",
+      "Warranty weakened"
+    ],
+    "counts_by_type": {
+      "added": 1,
+      "deleted": 1,
+      "modified": 8,
+      "moved": 0,
+      "unchanged": 8
+    },
+    "counts_by_level": {
+      "critical": 3,
+      "high": 6,
+      "medium": 1,
+      "low": 0,
+      "none": 8
+    },
+    "text": "Master Services Agreement v1 vs v2: 10 of 18 clauses changed (8 modified, 1 added, 1 deleted, 0 moved only). 3 critical and 6 high-materiality changes from the customer perspective.\n\nTop changes:\n- §4 Fees and Payment was modified (+6/-6 words). Payment period shortened: forty-five (45) days -> fifteen (15) days; Fee increased: USD 120,000 -> USD 132,000; Payment moved to in advance.\n- §3 Term was modified (+32/-8 words). Automatic renewal language introduced; Date changed: 1 March 2026 -> 1 April 2026.\n- §9→§10 Limitation of Liability was modified (+5/-5 words). Cap amount reduced: USD 500,000 -> USD 250,000; Duration changed: twelve (12) months -> six (6) months.\n- §13 (removed) Insurance was deleted. Insurance obligation deleted.\n- §14 Governing Law was modified (+3/-5 words). Governing law changed: New York -> Delaware.\n\nPlaybook flags: Auto-renewal added, Breach notice window extended, Confidentiality term reduced, Fees increased, Governing law / forum changed, Insurance obligation removed, Liability cap reduced, Non-solicitation added, Payment terms shortened, Termination notice reduced, Warranty weakened.\n\nThis is an automated review aid, not legal advice.",
+    "generator": "offline-deterministic"
+  },
+  "changes": [
+    {
+      "change_id": "C001",
+      "change_type": "unchanged",
+      "label": "Preamble",
+      "heading": "",
+      "topic": "general",
+      "old_number": "preamble",
+      "new_number": "preamble",
+      "similarity": 1.0,
+      "moved": false,
+      "renumbered": false,
+      "change_ratio": 0.0,
+      "words_inserted": 0,
+      "words_deleted": 0,
+      "numeric_changes": [],
+      "rule_hits": [],
+      "materiality_score": 0.0,
+      "materiality_level": "none",
+      "old_text": "This Master Services Agreement is entered into between Harrowgate & Pell Legal Ops Ltd (\"Customer\") and Quillmont Systems LLC (\"Provider\"). Both parties are fictional and this document is synthetic sample data.",
+      "new_text": "This Master Services Agreement is entered into between Harrowgate & Pell Legal Ops Ltd (\"Customer\") and Quillmont Systems LLC (\"Provider\"). Both parties are fictional and this document is synthetic sample data.",
+      "diff": [
+        {
+          "op": "equal",
+          "text": "This Master Services Agreement is entered into between Harrowgate & Pell Legal Ops Ltd (\"Customer\") and Quillmont Systems LLC (\"Provider\"). Both parties are fictional and this document is synthetic sample data."
+        }
+      ]
+    },
+    {
+      "change_id": "C002",
+      "change_type": "unchanged",
+      "label": "§1 Definitions",
+      "heading": "Definitions",
+      "topic": "confidentiality",
+      "old_number": "1",
+      "new_number": "1",
+      "similarity": 1.0,
+      "moved": false,
+      "renumbered": false,
+      "change_ratio": 0.0,
+      "words_inserted": 0,
+      "words_deleted": 0,
+      "numeric_changes": [],
+      "rule_hits": [],
+      "materiality_score": 0.0,
+      "materiality_level": "none",
+      "old_text": "Definitions. \"Services\" means the professional services described in a Statement of Work. \"Deliverables\" means all work product delivered by Provider under a Statement of Work. \"Confidential Information\" means any non-public information disclosed by one party to the other.",
+      "new_text": "Definitions. \"Services\" means the professional services described in a Statement of Work. \"Deliverables\" means all work product delivered by Provider under a Statement of Work. \"Confidential Information\" means any non-public information disclosed by one party to the other.",
+      "diff": [
+        {
+          "op": "equal",
+          "text": "Definitions. \"Services\" means the professional services described in a Statement of Work. \"Deliverables\" means all work product delivered by Provider under a Statement of Work. \"Confidential Information\" means any non-public information disclosed by one party to the other."
+        }
+      ]
+    },
+    {
+      "change_id": "C003",
+      "change_type": "unchanged",
+      "label": "§2 Services",
+      "heading": "Services",
+      "topic": "general",
+      "old_number": "2",
+      "new_number": "2",
+      "similarity": 1.0,
+      "moved": false,
+      "renumbered": false,
+      "change_ratio": 0.0,
+      "words_inserted": 0,
+      "words_deleted": 0,
+      "numeric_changes": [],
+      "rule_hits": [],
+      "materiality_score": 0.0,
+      "materiality_level": "none",
+      "old_text": "Services. Provider shall perform the Services described in each Statement of Work with due skill, care and diligence and in accordance with good industry practice.",
+      "new_text": "Services. Provider shall perform the Services described in each Statement of Work with due skill, care and diligence and in accordance with good industry practice.",
+      "diff": [
+        {
+          "op": "equal",
+          "text": "Services. Provider shall perform the Services described in each Statement of Work with due skill, care and diligence and in accordance with good industry practice."
+        }
+      ]
+    },
+    {
+      "change_id": "C004",
+      "change_type": "modified",
+      "label": "§3 Term",
+      "heading": "Term",
+      "topic": "term",
+      "old_number": "3",
+      "new_number": "3",
+      "similarity": 0.6163,
+      "moved": false,
+      "renumbered": false,
+      "change_ratio": 0.6471,
+      "words_inserted": 32,
+      "words_deleted": 8,
+      "numeric_changes": [
+        {
+          "kind": "date",
+          "old": "1 March 2026",
+          "new": "1 April 2026",
+          "old_value": 739676.0,
+          "new_value": 739707.0,
+          "unit": "date",
+          "direction": "increased",
+          "delta": 31.0,
+          "description": "date: 1 March 2026 -> 1 April 2026 (increased)"
+        },
+        {
+          "kind": "duration",
+          "old": null,
+          "new": "twelve (12) month",
+          "old_value": null,
+          "new_value": 360.0,
+          "unit": "month",
+          "direction": "added",
+          "delta": null,
+          "description": "duration: added twelve (12) month"
+        },
+        {
+          "kind": "duration",
+          "old": null,
+          "new": "sixty (60) days",
+          "old_value": null,
+          "new_value": 60.0,
+          "unit": "day",
+          "direction": "added",
+          "delta": null,
+          "description": "duration: added sixty (60) days"
+        }
+      ],
+      "rule_hits": [
+        {
+          "rule_id": "auto_renewal_added",
+          "title": "Auto-renewal added",
+          "party_at_risk": "customer",
+          "weight": 30,
+          "applied_weight": 30,
+          "evidence": "Automatic renewal language introduced"
+        },
+        {
+          "rule_id": "date_changed",
+          "title": "Key date changed",
+          "party_at_risk": "either",
+          "weight": 5,
+          "applied_weight": 5,
+          "evidence": "Date changed: 1 March 2026 -> 1 April 2026"
+        }
+      ],
+      "materiality_score": 74.4,
+      "materiality_level": "critical",
+      "old_text": "Term. This Agreement commences on 1 March 2026 (the \"Effective Date\") and continues for an initial term of twelve (12) months, unless terminated earlier in accordance with clause 11.",
+      "new_text": "Term. This Agreement commences on 1 April 2026 (the \"Effective Date\") and continues for an initial term of twelve (12) months, and thereafter shall automatically renew for successive twelve (12) month periods unless either party gives notice of non-renewal at least sixty (60) days before the end of the then-current term.",
+      "diff": [
+        {
+          "op": "equal",
+          "text": "Term. This Agreement commences on 1 "
+        },
+        {
+          "op": "delete",
+          "text": "March"
+        },
+        {
+          "op": "insert",
+          "text": "April"
+        },
+        {
+          "op": "equal",
+          "text": " 2026 (the \"Effective Date\") and continues for an initial term of twelve (12) months, "
+        },
+        {
+          "op": "insert",
+          "text": "and thereafter shall automatically renew for successive twelve (12) month periods "
+        },
+        {
+          "op": "equal",
+          "text": "unless "
+        },
+        {
+          "op": "delete",
+          "text": "terminated"
+        },
+        {
+          "op": "insert",
+          "text": "either"
+        },
+        {
+          "op": "equal",
+          "text": " "
+        },
+        {
+          "op": "delete",
+          "text": "earlier"
+        },
+        {
+          "op": "insert",
+          "text": "party"
+        },
+        {
+          "op": "equal",
+          "text": " "
+        },
+        {
+          "op": "delete",
+          "text": "in"
+        },
+        {
+          "op": "insert",
+          "text": "gives"
+        },
+        {
+          "op": "equal",
+          "text": " "
+        },
+        {
+          "op": "delete",
+          "text": "accordance"
+        },
+        {
+          "op": "insert",
+          "text": "notice"
+        },
+        {
+          "op": "equal",
+          "text": " "
+        },
+        {
+          "op": "delete",
+          "text": "with"
+        },
+        {
+          "op": "insert",
+          "text": "of"
+        },
+        {
+          "op": "equal",
+          "text": " "
+        },
+        {
+          "op": "delete",
+          "text": "clause"
+        },
+        {
+          "op": "insert",
+          "text": "non-renewal"
+        },
+        {
+          "op": "equal",
+          "text": " "
+        },
+        {
+          "op": "delete",
+          "text": "11"
+        },
+        {
+          "op": "insert",
+          "text": "at least sixty (60) days before the end of the then-current term"
+        },
+        {
+          "op": "equal",
+          "text": "."
+        }
+      ]
+    },
+    {
+      "change_id": "C005",
+      "change_type": "modified",
+      "label": "§4 Fees and Payment",
+      "heading": "Fees and Payment",
+      "topic": "payment",
+      "old_number": "4",
+      "new_number": "4",
+      "similarity": 0.8622,
+      "moved": false,
+      "renumbered": false,
+      "change_ratio": 0.2821,
+      "words_inserted": 6,
+      "words_deleted": 6,
+      "numeric_changes": [
+        {
+          "kind": "money",
+          "old": "USD 120,000",
+          "new": "USD 132,000",
+          "old_value": 120000.0,
+          "new_value": 132000.0,
+          "unit": "USD",
+          "direction": "increased",
+          "delta": 12000.0,
+          "description": "money: USD 120,000 -> USD 132,000 (increased)"
+        },
+        {
+          "kind": "duration",
+          "old": "forty-five (45) days",
+          "new": "fifteen (15) days",
+          "old_value": 45.0,
+          "new_value": 15.0,
+          "unit": "day",
+          "direction": "decreased",
+          "delta": -30.0,
+          "description": "duration: forty-five (45) days -> fifteen (15) days (decreased)"
+        }
+      ],
+      "rule_hits": [
+        {
+          "rule_id": "payment_terms_shortened",
+          "title": "Payment terms shortened",
+          "party_at_risk": "customer",
+          "weight": 25,
+          "applied_weight": 25,
+          "evidence": "Payment period shortened: forty-five (45) days -> fifteen (15) days"
+        },
+        {
+          "rule_id": "fees_increased",
+          "title": "Fees increased",
+          "party_at_risk": "customer",
+          "weight": 20,
+          "applied_weight": 20,
+          "evidence": "Fee increased: USD 120,000 -> USD 132,000"
+        },
+        {
+          "rule_id": "payment_in_advance",
+          "title": "Payment mechanics tightened",
+          "party_at_risk": "customer",
+          "weight": 10,
+          "applied_weight": 10,
+          "evidence": "Payment moved to in advance"
+        }
+      ],
+      "materiality_score": 78.5,
+      "materiality_level": "critical",
+      "old_text": "Fees and Payment. Customer shall pay the annual fee of USD 120,000 in quarterly instalments. Customer shall pay each undisputed invoice within forty-five (45) days of receipt.",
+      "new_text": "Fees and Payment. Customer shall pay the annual fee of USD 132,000 in quarterly instalments in advance. Customer shall pay each invoice within fifteen (15) days of receipt.",
+      "diff": [
+        {
+          "op": "equal",
+          "text": "Fees and Payment. Customer shall pay the annual fee of USD "
+        },
+        {
+          "op": "delete",
+          "text": "120,000"
+        },
+        {
+          "op": "insert",
+          "text": "132,000"
+        },
+        {
+          "op": "equal",
+          "text": " in quarterly instalments"
+        },
+        {
+          "op": "insert",
+          "text": " in advance"
+        },
+        {
+          "op": "equal",
+          "text": ". Customer shall pay each "
+        },
+        {
+          "op": "delete",
+          "text": "undisputed "
+        },
+        {
+          "op": "equal",
+          "text": "invoice within "
+        },
+        {
+          "op": "delete",
+          "text": "forty-five"
+        },
+        {
+          "op": "insert",
+          "text": "fifteen"
+        },
+        {
+          "op": "equal",
+          "text": " ("
+        },
+        {
+          "op": "delete",
+          "text": "45"
+        },
+        {
+          "op": "insert",
+          "text": "15"
+        },
+        {
+          "op": "equal",
+          "text": ") days of receipt."
+        }
+      ]
+    },
+    {
+      "change_id": "C006",
+      "change_type": "unchanged",
+      "label": "§5 Late Payment",
+      "heading": "Late Payment",
+      "topic": "payment",
+      "old_number": "5",
+      "new_number": "5",
+      "similarity": 1.0,
+      "moved": false,
+      "renumbered": false,
+      "change_ratio": 0.0,
+      "words_inserted": 0,
+      "words_deleted": 0,
+      "numeric_changes": [],
+      "rule_hits": [],
+      "materiality_score": 0.0,
+      "materiality_level": "none",
+      "old_text": "Late Payment. Overdue undisputed amounts shall bear interest at 1.0% per month from the due date until the date of payment.",
+      "new_text": "Late Payment. Overdue undisputed amounts shall bear interest at 1.0% per month from the due date until the date of payment.",
+      "diff": [
+        {
+          "op": "equal",
+          "text": "Late Payment. Overdue undisputed amounts shall bear interest at 1.0% per month from the due date until the date of payment."
+        }
+      ]
+    },
+    {
+      "change_id": "C007",
+      "change_type": "modified",
+      "label": "§6 Confidentiality",
+      "heading": "Confidentiality",
+      "topic": "confidentiality",
+      "old_number": "6",
+      "new_number": "6",
+      "similarity": 0.9535,
+      "moved": false,
+      "renumbered": false,
+      "change_ratio": 0.0413,
+      "words_inserted": 2,
+      "words_deleted": 2,
+      "numeric_changes": [
+        {
+          "kind": "duration",
+          "old": "five (5) years",
+          "new": "two (2) years",
+          "old_value": 1825.0,
+          "new_value": 730.0,
+          "unit": "year",
+          "direction": "decreased",
+          "delta": -1095.0,
+          "description": "duration: five (5) years -> two (2) years (decreased)"
+        }
+      ],
+      "rule_hits": [
+        {
+          "rule_id": "confidentiality_term_reduced",
+          "title": "Confidentiality term reduced",
+          "party_at_risk": "either",
+          "weight": 25,
+          "applied_weight": 25,
+          "evidence": "Confidentiality survival reduced: five (5) years -> two (2) years"
+        }
+      ],
+      "materiality_score": 36.2,
+      "materiality_level": "high",
+      "old_text": "Confidentiality. Each party shall keep the other party's Confidential Information confidential and shall use it only for the purposes of this Agreement. These obligations survive for five (5) years after termination.",
+      "new_text": "Confidentiality. Each party shall keep the other party's Confidential Information confidential and shall use it only for the purposes of this Agreement. These obligations survive for two (2) years after termination.",
+      "diff": [
+        {
+          "op": "equal",
+          "text": "Confidentiality. Each party shall keep the other party's Confidential Information confidential and shall use it only for the purposes of this Agreement. These obligations survive for "
+        },
+        {
+          "op": "delete",
+          "text": "five"
+        },
+        {
+          "op": "insert",
+          "text": "two"
+        },
+        {
+          "op": "equal",
+          "text": " ("
+        },
+        {
+          "op": "delete",
+          "text": "5"
+        },
+        {
+          "op": "insert",
+          "text": "2"
+        },
+        {
+          "op": "equal",
+          "text": ") years after termination."
+        }
+      ]
+    },
+    {
+      "change_id": "C008",
+      "change_type": "modified",
+      "label": "§12→§7 Data Protection",
+      "heading": "Data Protection",
+      "topic": "data_protection",
+      "old_number": "12",
+      "new_number": "7",
+      "similarity": 0.9179,
+      "moved": true,
+      "renumbered": true,
+      "change_ratio": 0.1333,
+      "words_inserted": 3,
+      "words_deleted": 3,
+      "numeric_changes": [
+        {
+          "kind": "duration",
+          "old": "forty-eight (48) hours",
+          "new": "seventy-two (72) hours",
+          "old_value": 2.0,
+          "new_value": 3.0,
+          "unit": "hour",
+          "direction": "increased",
+          "delta": 1.0,
+          "description": "duration: forty-eight (48) hours -> seventy-two (72) hours (increased)"
+        }
+      ],
+      "rule_hits": [
+        {
+          "rule_id": "breach_notice_extended",
+          "title": "Breach notice window extended",
+          "party_at_risk": "customer",
+          "weight": 20,
+          "applied_weight": 20,
+          "evidence": "Breach notification window extended: forty-eight (48) hours -> seventy-two (72) hours"
+        }
+      ],
+      "materiality_score": 37.0,
+      "materiality_level": "high",
+      "old_text": "Data Protection. Provider shall process personal data only on documented instructions from Customer and shall notify Customer of any personal data breach within forty-eight (48) hours.",
+      "new_text": "Data Protection. Provider shall process personal data only on documented instructions from Customer and shall notify Customer of any personal data breach within seventy-two (72) hours.",
+      "diff": [
+        {
+          "op": "equal",
+          "text": "Data Protection. Provider shall process personal data only on documented instructions from Customer and shall notify Customer of any personal data breach within "
+        },
+        {
+          "op": "delete",
+          "text": "forty-eight"
+        },
+        {
+          "op": "insert",
+          "text": "seventy-two"
+        },
+        {
+          "op": "equal",
+          "text": " ("
+        },
+        {
+          "op": "delete",
+          "text": "48"
+        },
+        {
+          "op": "insert",
+          "text": "72"
+        },
+        {
+          "op": "equal",
+          "text": ") hours."
+        }
+      ]
+    },
+    {
+      "change_id": "C009",
+      "change_type": "unchanged",
+      "label": "§7→§8 Intellectual Property",
+      "heading": "Intellectual Property",
+      "topic": "ip",
+      "old_number": "7",
+      "new_number": "8",
+      "similarity": 1.0,
+      "moved": false,
+      "renumbered": true,
+      "change_ratio": 0.0,
+      "words_inserted": 0,
+      "words_deleted": 0,
+      "numeric_changes": [],
+      "rule_hits": [],
+      "materiality_score": 0.0,
+      "materiality_level": "none",
+      "old_text": "Intellectual Property. All Deliverables, upon full payment, shall vest in Customer. Provider retains ownership of its pre-existing tools and grants Customer a perpetual licence to use them as part of the Deliverables.",
+      "new_text": "Intellectual Property. All Deliverables, upon full payment, shall vest in Customer. Provider retains ownership of its pre-existing tools and grants Customer a perpetual licence to use them as part of the Deliverables.",
+      "diff": [
+        {
+          "op": "equal",
+          "text": "Intellectual Property. All Deliverables, upon full payment, shall vest in Customer. Provider retains ownership of its pre-existing tools and grants Customer a perpetual licence to use them as part of the Deliverables."
+        }
+      ]
+    },
+    {
+      "change_id": "C010",
+      "change_type": "modified",
+      "label": "§8→§9 Warranties",
+      "heading": "Warranties",
+      "topic": "warranty",
+      "old_number": "8",
+      "new_number": "9",
+      "similarity": 0.8711,
+      "moved": false,
+      "renumbered": true,
+      "change_ratio": 0.1847,
+      "words_inserted": 3,
+      "words_deleted": 4,
+      "numeric_changes": [
+        {
+          "kind": "duration",
+          "old": "ninety (90) days",
+          "new": "thirty (30) days",
+          "old_value": 90.0,
+          "new_value": 30.0,
+          "unit": "day",
+          "direction": "decreased",
+          "delta": -60.0,
+          "description": "duration: ninety (90) days -> thirty (30) days (decreased)"
+        }
+      ],
+      "rule_hits": [
+        {
+          "rule_id": "warranty_weakened",
+          "title": "Warranty weakened",
+          "party_at_risk": "customer",
+          "weight": 20,
+          "applied_weight": 20,
+          "evidence": "Warranty period shortened: ninety (90) days -> thirty (30) days"
+        }
+      ],
+      "materiality_score": 35.5,
+      "materiality_level": "high",
+      "old_text": "Warranties. Provider warrants that the Services will be performed in a professional and workmanlike manner and that the Deliverables will conform to the Statement of Work for ninety (90) days after acceptance.",
+      "new_text": "Warranties. Provider warrants that the Services will be performed in a professional manner and that the Deliverables will materially conform to the Statement of Work for thirty (30) days after acceptance.",
+      "diff": [
+        {
+          "op": "equal",
+          "text": "Warranties. Provider warrants that the Services will be performed in a professional "
+        },
+        {
+          "op": "delete",
+          "text": "and workmanlike "
+        },
+        {
+          "op": "equal",
+          "text": "manner and that the Deliverables will"
+        },
+        {
+          "op": "insert",
+          "text": " materially"
+        },
+        {
+          "op": "equal",
+          "text": " conform to the Statement of Work for "
+        },
+        {
+          "op": "delete",
+          "text": "ninety"
+        },
+        {
+          "op": "insert",
+          "text": "thirty"
+        },
+        {
+          "op": "equal",
+          "text": " ("
+        },
+        {
+          "op": "delete",
+          "text": "90"
+        },
+        {
+          "op": "insert",
+          "text": "30"
+        },
+        {
+          "op": "equal",
+          "text": ") days after acceptance."
+        }
+      ]
+    },
+    {
+      "change_id": "C011",
+      "change_type": "modified",
+      "label": "§9→§10 Limitation of Liability",
+      "heading": "Limitation of Liability",
+      "topic": "liability",
+      "old_number": "9",
+      "new_number": "10",
+      "similarity": 0.9245,
+      "moved": false,
+      "renumbered": true,
+      "change_ratio": 0.1632,
+      "words_inserted": 5,
+      "words_deleted": 5,
+      "numeric_changes": [
+        {
+          "kind": "duration",
+          "old": "twelve (12) months",
+          "new": "six (6) months",
+          "old_value": 360.0,
+          "new_value": 180.0,
+          "unit": "month",
+          "direction": "decreased",
+          "delta": -180.0,
+          "description": "duration: twelve (12) months -> six (6) months (decreased)"
+        },
+        {
+          "kind": "money",
+          "old": "USD 500,000",
+          "new": "USD 250,000",
+          "old_value": 500000.0,
+          "new_value": 250000.0,
+          "unit": "USD",
+          "direction": "decreased",
+          "delta": -250000.0,
+          "description": "money: USD 500,000 -> USD 250,000 (decreased)"
+        }
+      ],
+      "rule_hits": [
+        {
+          "rule_id": "liability_cap_reduced",
+          "title": "Liability cap reduced",
+          "party_at_risk": "customer",
+          "weight": 45,
+          "applied_weight": 45,
+          "evidence": "Cap amount reduced: USD 500,000 -> USD 250,000"
+        }
+      ],
+      "materiality_score": 64.9,
+      "materiality_level": "critical",
+      "old_text": "Limitation of Liability. Provider's total aggregate liability arising out of or in connection with this Agreement shall not exceed the greater of the total fees paid in the twelve (12) months preceding the claim or USD 500,000.",
+      "new_text": "Limitation of Liability. Provider's total aggregate liability arising out of or in connection with this Agreement shall not exceed the lesser of the total fees paid in the six (6) months preceding the claim or USD 250,000.",
+      "diff": [
+        {
+          "op": "equal",
+          "text": "Limitation of Liability. Provider's total aggregate liability arising out of or in connection with this Agreement shall not exceed the "
+        },
+        {
+          "op": "delete",
+          "text": "greater"
+        },
+        {
+          "op": "insert",
+          "text": "lesser"
+        },
+        {
+          "op": "equal",
+          "text": " of the total fees paid in the "
+        },
+        {
+          "op": "delete",
+          "text": "twelve"
+        },
+        {
+          "op": "insert",
+          "text": "six"
+        },
+        {
+          "op": "equal",
+          "text": " ("
+        },
+        {
+          "op": "delete",
+          "text": "12"
+        },
+        {
+          "op": "insert",
+          "text": "6"
+        },
+        {
+          "op": "equal",
+          "text": ") months preceding the claim or USD "
+        },
+        {
+          "op": "delete",
+          "text": "500,000"
+        },
+        {
+          "op": "insert",
+          "text": "250,000"
+        },
+        {
+          "op": "equal",
+          "text": "."
+        }
+      ]
+    },
+    {
+      "change_id": "C012",
+      "change_type": "unchanged",
+      "label": "§10→§11 Indemnification",
+      "heading": "Indemnification",
+      "topic": "indemnity",
+      "old_number": "10",
+      "new_number": "11",
+      "similarity": 1.0,
+      "moved": false,
+      "renumbered": true,
+      "change_ratio": 0.0,
+      "words_inserted": 0,
+      "words_deleted": 0,
+      "numeric_changes": [],
+      "rule_hits": [],
+      "materiality_score": 0.0,
+      "materiality_level": "none",
+      "old_text": "Indemnification. Provider shall defend, indemnify and hold harmless Customer against any third-party claim alleging that the Deliverables infringe any intellectual property right.",
+      "new_text": "Indemnification. Provider shall defend, indemnify and hold harmless Customer against any third-party claim alleging that the Deliverables infringe any intellectual property right.",
+      "diff": [
+        {
+          "op": "equal",
+          "text": "Indemnification. Provider shall defend, indemnify and hold harmless Customer against any third-party claim alleging that the Deliverables infringe any intellectual property right."
+        }
+      ]
+    },
+    {
+      "change_id": "C013",
+      "change_type": "modified",
+      "label": "§11→§12 Termination",
+      "heading": "Termination",
+      "topic": "termination",
+      "old_number": "11",
+      "new_number": "12",
+      "similarity": 0.9701,
+      "moved": false,
+      "renumbered": true,
+      "change_ratio": 0.0653,
+      "words_inserted": 2,
+      "words_deleted": 2,
+      "numeric_changes": [
+        {
+          "kind": "duration",
+          "old": "ninety (90) days",
+          "new": "thirty (30) days",
+          "old_value": 90.0,
+          "new_value": 30.0,
+          "unit": "day",
+          "direction": "decreased",
+          "delta": -60.0,
+          "description": "duration: ninety (90) days -> thirty (30) days (decreased)"
+        }
+      ],
+      "rule_hits": [
+        {
+          "rule_id": "termination_notice_reduced",
+          "title": "Termination notice reduced",
+          "party_at_risk": "either",
+          "weight": 20,
+          "applied_weight": 20,
+          "evidence": "Termination notice shortened: ninety (90) days -> thirty (30) days"
+        }
+      ],
+      "materiality_score": 32.0,
+      "materiality_level": "medium",
+      "old_text": "Termination. Either party may terminate this Agreement for convenience upon ninety (90) days' written notice. Either party may terminate immediately if the other party commits a material breach that is not remedied within thirty (30) days.",
+      "new_text": "Termination. Either party may terminate this Agreement for convenience upon thirty (30) days' written notice. Either party may terminate immediately if the other party commits a material breach that is not remedied within thirty (30) days.",
+      "diff": [
+        {
+          "op": "equal",
+          "text": "Termination. Either party may terminate this Agreement for convenience upon "
+        },
+        {
+          "op": "delete",
+          "text": "ninety"
+        },
+        {
+          "op": "insert",
+          "text": "thirty"
+        },
+        {
+          "op": "equal",
+          "text": " ("
+        },
+        {
+          "op": "delete",
+          "text": "90"
+        },
+        {
+          "op": "insert",
+          "text": "30"
+        },
+        {
+          "op": "equal",
+          "text": ") days' written notice. Either party may terminate immediately if the other party commits a material breach that is not remedied within thirty (30) days."
+        }
+      ]
+    },
+    {
+      "change_id": "C014",
+      "change_type": "deleted",
+      "label": "§13 (removed) Insurance",
+      "heading": "Insurance",
+      "topic": "insurance",
+      "old_number": "13",
+      "new_number": null,
+      "similarity": 0.0,
+      "moved": false,
+      "renumbered": false,
+      "change_ratio": 1.0,
+      "words_inserted": 0,
+      "words_deleted": 21,
+      "numeric_changes": [
+        {
+          "kind": "money",
+          "old": "USD 2,000,000",
+          "new": null,
+          "old_value": 2000000.0,
+          "new_value": null,
+          "unit": "USD",
+          "direction": "removed",
+          "delta": null,
+          "description": "money: removed USD 2,000,000"
+        }
+      ],
+      "rule_hits": [
+        {
+          "rule_id": "insurance_removed",
+          "title": "Insurance obligation removed",
+          "party_at_risk": "customer",
+          "weight": 25,
+          "applied_weight": 25,
+          "evidence": "Insurance obligation deleted"
+        }
+      ],
+      "materiality_score": 50.0,
+      "materiality_level": "high",
+      "old_text": "Insurance. Provider shall maintain professional indemnity insurance of not less than USD 2,000,000 for the duration of this Agreement.",
+      "new_text": "",
+      "diff": [
+        {
+          "op": "delete",
+          "text": "Insurance. Provider shall maintain professional indemnity insurance of not less than USD 2,000,000 for the duration of this Agreement."
+        }
+      ]
+    },
+    {
+      "change_id": "C015",
+      "change_type": "added",
+      "label": "§13 (new) Non-Solicitation",
+      "heading": "Non-Solicitation",
+      "topic": "non_solicitation",
+      "old_number": null,
+      "new_number": "13",
+      "similarity": 0.0,
+      "moved": false,
+      "renumbered": false,
+      "change_ratio": 1.0,
+      "words_inserted": 27,
+      "words_deleted": 0,
+      "numeric_changes": [
+        {
+          "kind": "duration",
+          "old": null,
+          "new": "twelve (12) months",
+          "old_value": null,
+          "new_value": 360.0,
+          "unit": "month",
+          "direction": "added",
+          "delta": null,
+          "description": "duration: added twelve (12) months"
+        }
+      ],
+      "rule_hits": [
+        {
+          "rule_id": "non_solicit_added",
+          "title": "Non-solicitation added",
+          "party_at_risk": "customer",
+          "weight": 15,
+          "applied_weight": 15,
+          "evidence": "New non-solicitation restriction"
+        }
+      ],
+      "materiality_score": 35.0,
+      "materiality_level": "high",
+      "old_text": "",
+      "new_text": "Non-Solicitation. During the term and for twelve (12) months thereafter, Customer shall not solicit or hire any employee of Provider who was involved in the Services.",
+      "diff": [
+        {
+          "op": "insert",
+          "text": "Non-Solicitation. During the term and for twelve (12) months thereafter, Customer shall not solicit or hire any employee of Provider who was involved in the Services."
+        }
+      ]
+    },
+    {
+      "change_id": "C016",
+      "change_type": "modified",
+      "label": "§14 Governing Law",
+      "heading": "Governing Law",
+      "topic": "governing_law",
+      "old_number": "14",
+      "new_number": "14",
+      "similarity": 0.7753,
+      "moved": false,
+      "renumbered": false,
+      "change_ratio": 0.2865,
+      "words_inserted": 3,
+      "words_deleted": 5,
+      "numeric_changes": [],
+      "rule_hits": [
+        {
+          "rule_id": "governing_law_changed",
+          "title": "Governing law / forum changed",
+          "party_at_risk": "either",
+          "weight": 35,
+          "applied_weight": 35,
+          "evidence": "Governing law changed: New York -> Delaware"
+        }
+      ],
+      "materiality_score": 48.6,
+      "materiality_level": "high",
+      "old_text": "Governing Law. This Agreement is governed by the laws of the State of New York, and the courts of New York County shall have exclusive jurisdiction.",
+      "new_text": "Governing Law. This Agreement is governed by the laws of the State of Delaware, and the courts of Wilmington, Delaware shall have exclusive jurisdiction.",
+      "diff": [
+        {
+          "op": "equal",
+          "text": "Governing Law. This Agreement is governed by the laws of the State of "
+        },
+        {
+          "op": "delete",
+          "text": "New York"
+        },
+        {
+          "op": "insert",
+          "text": "Delaware"
+        },
+        {
+          "op": "equal",
+          "text": ", and the courts of "
+        },
+        {
+          "op": "delete",
+          "text": "New"
+        },
+        {
+          "op": "insert",
+          "text": "Wilmington,"
+        },
+        {
+          "op": "equal",
+          "text": " "
+        },
+        {
+          "op": "delete",
+          "text": "York County"
+        },
+        {
+          "op": "insert",
+          "text": "Delaware"
+        },
+        {
+          "op": "equal",
+          "text": " shall have exclusive jurisdiction."
+        }
+      ]
+    },
+    {
+      "change_id": "C017",
+      "change_type": "unchanged",
+      "label": "§15 Notices",
+      "heading": "Notices",
+      "topic": "notices",
+      "old_number": "15",
+      "new_number": "15",
+      "similarity": 1.0,
+      "moved": false,
+      "renumbered": false,
+      "change_ratio": 0.0,
+      "words_inserted": 0,
+      "words_deleted": 0,
+      "numeric_changes": [],
+      "rule_hits": [],
+      "materiality_score": 0.0,
+      "materiality_level": "none",
+      "old_text": "Notices. Notices shall be in writing and delivered by hand or by email to the addresses set out in the Statement of Work.",
+      "new_text": "Notices. Notices shall be in writing and delivered by hand or by email to the addresses set out in the Statement of Work.",
+      "diff": [
+        {
+          "op": "equal",
+          "text": "Notices. Notices shall be in writing and delivered by hand or by email to the addresses set out in the Statement of Work."
+        }
+      ]
+    },
+    {
+      "change_id": "C018",
+      "change_type": "unchanged",
+      "label": "§16 Entire Agreement",
+      "heading": "Entire Agreement",
+      "topic": "general",
+      "old_number": "16",
+      "new_number": "16",
+      "similarity": 1.0,
+      "moved": false,
+      "renumbered": false,
+      "change_ratio": 0.0,
+      "words_inserted": 0,
+      "words_deleted": 0,
+      "numeric_changes": [],
+      "rule_hits": [],
+      "materiality_score": 0.0,
+      "materiality_level": "none",
+      "old_text": "Entire Agreement. This Agreement and each Statement of Work constitute the entire agreement between the parties and supersede all prior negotiations.",
+      "new_text": "Entire Agreement. This Agreement and each Statement of Work constitute the entire agreement between the parties and supersede all prior negotiations.",
+      "diff": [
+        {
+          "op": "equal",
+          "text": "Entire Agreement. This Agreement and each Statement of Work constitute the entire agreement between the parties and supersede all prior negotiations."
+        }
+      ]
+    }
+  ],
+  "disclaimer": "Automated review aid. Not legal advice."
+}

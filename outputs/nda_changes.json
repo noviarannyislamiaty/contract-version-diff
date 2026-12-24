@@ -1,0 +1,658 @@
+{
+  "title": "Mutual NDA v1 vs v2",
+  "perspective": "customer",
+  "tool": {
+    "name": "contract-version-diff",
+    "version": "1.0.0"
+  },
+  "meta": {
+    "old_file": "nda_v1.txt",
+    "new_file": "nda_v2.txt",
+    "generated_utc": "2026-12-23T07:03:53Z",
+    "threshold": 0.3
+  },
+  "clause_counts": {
+    "old": 11,
+    "new": 11
+  },
+  "summary": {
+    "headline": "Mutual NDA v1 vs v2: 8 of 12 clauses changed (6 modified, 1 added, 1 deleted, 0 moved only). 0 critical and 4 high-materiality changes from the customer perspective.",
+    "top_changes": [
+      "§8 (new) Residuals was added. Residuals clause lets the other side reuse retained know-how.",
+      "§10 Governing Law was modified (+2/-4 words). Governing law changed: England and Wales -> Singapore.",
+      "§7→§5 Term was modified (+5/-5 words, also moved). Confidentiality survival reduced: five (5) years -> two (2) years; Duration changed: two (2) years -> one (1) year.",
+      "§9 (removed) Remedies was deleted. Remedies / injunctive relief clause deleted.",
+      "§2 Confidential Information was modified (+1/-11 words). Definition of Confidential Information narrowed."
+    ],
+    "playbook_flags": [
+      "Confidential Information definition narrowed",
+      "Confidentiality term reduced",
+      "Governing law / forum changed",
+      "New confidentiality exclusion",
+      "Permitted disclosure widened",
+      "Remedies clause removed",
+      "Residuals clause added"
+    ],
+    "counts_by_type": {
+      "added": 1,
+      "deleted": 1,
+      "modified": 6,
+      "moved": 0,
+      "unchanged": 4
+    },
+    "counts_by_level": {
+      "critical": 0,
+      "high": 4,
+      "medium": 4,
+      "low": 0,
+      "none": 4
+    },
+    "text": "Mutual NDA v1 vs v2: 8 of 12 clauses changed (6 modified, 1 added, 1 deleted, 0 moved only). 0 critical and 4 high-materiality changes from the customer perspective.\n\nTop changes:\n- §8 (new) Residuals was added. Residuals clause lets the other side reuse retained know-how.\n- §10 Governing Law was modified (+2/-4 words). Governing law changed: England and Wales -> Singapore.\n- §7→§5 Term was modified (+5/-5 words, also moved). Confidentiality survival reduced: five (5) years -> two (2) years; Duration changed: two (2) years -> one (1) year.\n- §9 (removed) Remedies was deleted. Remedies / injunctive relief clause deleted.\n- §2 Confidential Information was modified (+1/-11 words). Definition of Confidential Information narrowed.\n\nPlaybook flags: Confidential Information definition narrowed, Confidentiality term reduced, Governing law / forum changed, New confidentiality exclusion, Permitted disclosure widened, Remedies clause removed, Residuals clause added.\n\nThis is an automated review aid, not legal advice.",
+    "generator": "offline-deterministic"
+  },
+  "changes": [
+    {
+      "change_id": "C001",
+      "change_type": "unchanged",
+      "label": "Preamble",
+      "heading": "",
+      "topic": "general",
+      "old_number": "preamble",
+      "new_number": "preamble",
+      "similarity": 1.0,
+      "moved": false,
+      "renumbered": false,
+      "change_ratio": 0.0,
+      "words_inserted": 0,
+      "words_deleted": 0,
+      "numeric_changes": [],
+      "rule_hits": [],
+      "materiality_score": 0.0,
+      "materiality_level": "none",
+      "old_text": "This synthetic Mutual Non-Disclosure Agreement is made between Harrowgate & Pell Legal Ops Ltd and Brindlecourt Analytics Pte (both fictional).",
+      "new_text": "This synthetic Mutual Non-Disclosure Agreement is made between Harrowgate & Pell Legal Ops Ltd and Brindlecourt Analytics Pte (both fictional).",
+      "diff": [
+        {
+          "op": "equal",
+          "text": "This synthetic Mutual Non-Disclosure Agreement is made between Harrowgate & Pell Legal Ops Ltd and Brindlecourt Analytics Pte (both fictional)."
+        }
+      ]
+    },
+    {
+      "change_id": "C002",
+      "change_type": "unchanged",
+      "label": "§1 Purpose",
+      "heading": "Purpose",
+      "topic": "confidentiality",
+      "old_number": "1",
+      "new_number": "1",
+      "similarity": 1.0,
+      "moved": false,
+      "renumbered": false,
+      "change_ratio": 0.0,
+      "words_inserted": 0,
+      "words_deleted": 0,
+      "numeric_changes": [],
+      "rule_hits": [],
+      "materiality_score": 0.0,
+      "materiality_level": "none",
+      "old_text": "Purpose. The parties wish to exchange Confidential Information solely to evaluate a potential data analytics engagement (the \"Purpose\").",
+      "new_text": "Purpose. The parties wish to exchange Confidential Information solely to evaluate a potential data analytics engagement (the \"Purpose\").",
+      "diff": [
+        {
+          "op": "equal",
+          "text": "Purpose. The parties wish to exchange Confidential Information solely to evaluate a potential data analytics engagement (the \"Purpose\")."
+        }
+      ]
+    },
+    {
+      "change_id": "C003",
+      "change_type": "modified",
+      "label": "§2 Confidential Information",
+      "heading": "Confidential Information",
+      "topic": "confidentiality",
+      "old_number": "2",
+      "new_number": "2",
+      "similarity": 0.7601,
+      "moved": false,
+      "renumbered": false,
+      "change_ratio": 0.3224,
+      "words_inserted": 1,
+      "words_deleted": 11,
+      "numeric_changes": [],
+      "rule_hits": [
+        {
+          "rule_id": "definition_narrowed",
+          "title": "Confidential Information definition narrowed",
+          "party_at_risk": "either",
+          "weight": 20,
+          "applied_weight": 20,
+          "evidence": "Definition of Confidential Information narrowed"
+        }
+      ],
+      "materiality_score": 34.7,
+      "materiality_level": "medium",
+      "old_text": "Confidential Information. Confidential Information means all technical, commercial and financial information disclosed by a party, whether orally or in writing, that is marked confidential or would reasonably be understood to be confidential.",
+      "new_text": "Confidential Information. Confidential Information means all technical, commercial and financial information disclosed by a party in writing that is clearly marked confidential.",
+      "diff": [
+        {
+          "op": "equal",
+          "text": "Confidential Information. Confidential Information means all technical, commercial and financial information disclosed by a party"
+        },
+        {
+          "op": "delete",
+          "text": ", whether orally or"
+        },
+        {
+          "op": "equal",
+          "text": " in writing"
+        },
+        {
+          "op": "delete",
+          "text": ","
+        },
+        {
+          "op": "equal",
+          "text": " that is "
+        },
+        {
+          "op": "insert",
+          "text": "clearly "
+        },
+        {
+          "op": "equal",
+          "text": "marked confidential"
+        },
+        {
+          "op": "delete",
+          "text": " or would reasonably be understood to be confidential"
+        },
+        {
+          "op": "equal",
+          "text": "."
+        }
+      ]
+    },
+    {
+      "change_id": "C004",
+      "change_type": "modified",
+      "label": "§3 Exclusions",
+      "heading": "Exclusions",
+      "topic": "exclusions",
+      "old_number": "3",
+      "new_number": "3",
+      "similarity": 0.9231,
+      "moved": false,
+      "renumbered": false,
+      "change_ratio": 0.2364,
+      "words_inserted": 9,
+      "words_deleted": 1,
+      "numeric_changes": [],
+      "rule_hits": [
+        {
+          "rule_id": "new_exclusion",
+          "title": "New confidentiality exclusion",
+          "party_at_risk": "either",
+          "weight": 15,
+          "applied_weight": 15,
+          "evidence": "New carve-out from confidentiality obligations"
+        }
+      ],
+      "materiality_score": 27.1,
+      "materiality_level": "medium",
+      "old_text": "Exclusions. Confidential Information does not include information that is or becomes public through no fault of the receiving party, or that was lawfully known to the receiving party before disclosure.",
+      "new_text": "Exclusions. Confidential Information does not include information that is or becomes public through no fault of the receiving party, that was lawfully known to the receiving party before disclosure, or that is independently developed by the receiving party.",
+      "diff": [
+        {
+          "op": "equal",
+          "text": "Exclusions. Confidential Information does not include information that is or becomes public through no fault of the receiving party, "
+        },
+        {
+          "op": "delete",
+          "text": "or "
+        },
+        {
+          "op": "equal",
+          "text": "that was lawfully known to the receiving party before disclosure"
+        },
+        {
+          "op": "insert",
+          "text": ", or that is independently developed by the receiving party"
+        },
+        {
+          "op": "equal",
+          "text": "."
+        }
+      ]
+    },
+    {
+      "change_id": "C005",
+      "change_type": "unchanged",
+      "label": "§4 Obligations",
+      "heading": "Obligations",
+      "topic": "confidentiality",
+      "old_number": "4",
+      "new_number": "4",
+      "similarity": 1.0,
+      "moved": false,
+      "renumbered": false,
+      "change_ratio": 0.0,
+      "words_inserted": 0,
+      "words_deleted": 0,
+      "numeric_changes": [],
+      "rule_hits": [],
+      "materiality_score": 0.0,
+      "materiality_level": "none",
+      "old_text": "Obligations. The receiving party shall protect the Confidential Information using at least the same degree of care it uses for its own confidential information, and in no event less than reasonable care.",
+      "new_text": "Obligations. The receiving party shall protect the Confidential Information using at least the same degree of care it uses for its own confidential information, and in no event less than reasonable care.",
+      "diff": [
+        {
+          "op": "equal",
+          "text": "Obligations. The receiving party shall protect the Confidential Information using at least the same degree of care it uses for its own confidential information, and in no event less than reasonable care."
+        }
+      ]
+    },
+    {
+      "change_id": "C006",
+      "change_type": "modified",
+      "label": "§7→§5 Term",
+      "heading": "Term",
+      "topic": "term",
+      "old_number": "7",
+      "new_number": "5",
+      "similarity": 0.8937,
+      "moved": true,
+      "renumbered": true,
+      "change_ratio": 0.1625,
+      "words_inserted": 5,
+      "words_deleted": 5,
+      "numeric_changes": [
+        {
+          "kind": "duration",
+          "old": "two (2) years",
+          "new": "one (1) year",
+          "old_value": 730.0,
+          "new_value": 365.0,
+          "unit": "year",
+          "direction": "decreased",
+          "delta": -365.0,
+          "description": "duration: two (2) years -> one (1) year (decreased)"
+        },
+        {
+          "kind": "duration",
+          "old": "five (5) years",
+          "new": "two (2) years",
+          "old_value": 1825.0,
+          "new_value": 730.0,
+          "unit": "year",
+          "direction": "decreased",
+          "delta": -1095.0,
+          "description": "duration: five (5) years -> two (2) years (decreased)"
+        }
+      ],
+      "rule_hits": [
+        {
+          "rule_id": "confidentiality_term_reduced",
+          "title": "Confidentiality term reduced",
+          "party_at_risk": "either",
+          "weight": 25,
+          "applied_weight": 25,
+          "evidence": "Confidentiality survival reduced: five (5) years -> two (2) years"
+        }
+      ],
+      "materiality_score": 47.9,
+      "materiality_level": "high",
+      "old_text": "Term. This Agreement remains in force for two (2) years from 15 January 2026, and the confidentiality obligations survive for five (5) years after expiry.",
+      "new_text": "Term. This Agreement remains in force for one (1) year from 15 January 2026, and the confidentiality obligations survive for two (2) years after expiry.",
+      "diff": [
+        {
+          "op": "equal",
+          "text": "Term. This Agreement remains in force for "
+        },
+        {
+          "op": "delete",
+          "text": "two"
+        },
+        {
+          "op": "insert",
+          "text": "one"
+        },
+        {
+          "op": "equal",
+          "text": " ("
+        },
+        {
+          "op": "delete",
+          "text": "2"
+        },
+        {
+          "op": "insert",
+          "text": "1"
+        },
+        {
+          "op": "equal",
+          "text": ") "
+        },
+        {
+          "op": "delete",
+          "text": "years"
+        },
+        {
+          "op": "insert",
+          "text": "year"
+        },
+        {
+          "op": "equal",
+          "text": " from 15 January 2026, and the confidentiality obligations survive for "
+        },
+        {
+          "op": "delete",
+          "text": "five"
+        },
+        {
+          "op": "insert",
+          "text": "two"
+        },
+        {
+          "op": "equal",
+          "text": " ("
+        },
+        {
+          "op": "delete",
+          "text": "5"
+        },
+        {
+          "op": "insert",
+          "text": "2"
+        },
+        {
+          "op": "equal",
+          "text": ") years after expiry."
+        }
+      ]
+    },
+    {
+      "change_id": "C007",
+      "change_type": "modified",
+      "label": "§5→§6 Permitted Disclosure",
+      "heading": "Permitted Disclosure",
+      "topic": "confidentiality",
+      "old_number": "5",
+      "new_number": "6",
+      "similarity": 0.8452,
+      "moved": false,
+      "renumbered": true,
+      "change_ratio": 0.2883,
+      "words_inserted": 2,
+      "words_deleted": 6,
+      "numeric_changes": [],
+      "rule_hits": [
+        {
+          "rule_id": "disclosure_widened",
+          "title": "Permitted disclosure widened",
+          "party_at_risk": "either",
+          "weight": 15,
+          "applied_weight": 15,
+          "evidence": "Permitted recipients broadened"
+        }
+      ],
+      "materiality_score": 28.6,
+      "materiality_level": "medium",
+      "old_text": "Permitted Disclosure. The receiving party may disclose Confidential Information to its employees and professional advisers who need to know it for the Purpose and are bound by equivalent obligations.",
+      "new_text": "Permitted Disclosure. The receiving party may disclose Confidential Information to its employees, affiliates, contractors and professional advisers who need to know it for the Purpose.",
+      "diff": [
+        {
+          "op": "equal",
+          "text": "Permitted Disclosure. The receiving party may disclose Confidential Information to its employees"
+        },
+        {
+          "op": "insert",
+          "text": ", affiliates, contractors"
+        },
+        {
+          "op": "equal",
+          "text": " and professional advisers who need to know it for the Purpose"
+        },
+        {
+          "op": "delete",
+          "text": " and are bound by equivalent obligations"
+        },
+        {
+          "op": "equal",
+          "text": "."
+        }
+      ]
+    },
+    {
+      "change_id": "C008",
+      "change_type": "modified",
+      "label": "§6→§7 Return of Materials",
+      "heading": "Return of Materials",
+      "topic": "confidentiality",
+      "old_number": "6",
+      "new_number": "7",
+      "similarity": 0.8535,
+      "moved": false,
+      "renumbered": true,
+      "change_ratio": 0.2818,
+      "words_inserted": 2,
+      "words_deleted": 8,
+      "numeric_changes": [
+        {
+          "kind": "duration",
+          "old": "thirty (30) days",
+          "new": "ten (10) days",
+          "old_value": 30.0,
+          "new_value": 10.0,
+          "unit": "day",
+          "direction": "decreased",
+          "delta": -20.0,
+          "description": "duration: thirty (30) days -> ten (10) days (decreased)"
+        }
+      ],
+      "rule_hits": [],
+      "materiality_score": 18.5,
+      "materiality_level": "medium",
+      "old_text": "Return of Materials. Upon written request, the receiving party shall return or destroy all Confidential Information within thirty (30) days and certify the destruction in writing.",
+      "new_text": "Return of Materials. Upon written request, the receiving party shall return or destroy all Confidential Information within ten (10) days.",
+      "diff": [
+        {
+          "op": "equal",
+          "text": "Return of Materials. Upon written request, the receiving party shall return or destroy all Confidential Information within "
+        },
+        {
+          "op": "delete",
+          "text": "thirty"
+        },
+        {
+          "op": "insert",
+          "text": "ten"
+        },
+        {
+          "op": "equal",
+          "text": " ("
+        },
+        {
+          "op": "delete",
+          "text": "30"
+        },
+        {
+          "op": "insert",
+          "text": "10"
+        },
+        {
+          "op": "equal",
+          "text": ") days"
+        },
+        {
+          "op": "delete",
+          "text": " and certify the destruction in writing"
+        },
+        {
+          "op": "equal",
+          "text": "."
+        }
+      ]
+    },
+    {
+      "change_id": "C009",
+      "change_type": "added",
+      "label": "§8 (new) Residuals",
+      "heading": "Residuals",
+      "topic": "residuals",
+      "old_number": null,
+      "new_number": "8",
+      "similarity": 0.0,
+      "moved": false,
+      "renumbered": false,
+      "change_ratio": 1.0,
+      "words_inserted": 24,
+      "words_deleted": 0,
+      "numeric_changes": [],
+      "rule_hits": [
+        {
+          "rule_id": "residuals_added",
+          "title": "Residuals clause added",
+          "party_at_risk": "either",
+          "weight": 35,
+          "applied_weight": 35,
+          "evidence": "Residuals clause lets the other side reuse retained know-how"
+        }
+      ],
+      "materiality_score": 50.0,
+      "materiality_level": "high",
+      "old_text": "",
+      "new_text": "Residuals. Either party may use any information retained in the unaided memory of its personnel, including ideas, concepts and know-how, for any purpose.",
+      "diff": [
+        {
+          "op": "insert",
+          "text": "Residuals. Either party may use any information retained in the unaided memory of its personnel, including ideas, concepts and know-how, for any purpose."
+        }
+      ]
+    },
+    {
+      "change_id": "C010",
+      "change_type": "unchanged",
+      "label": "§8→§9 No Licence",
+      "heading": "No Licence",
+      "topic": "ip",
+      "old_number": "8",
+      "new_number": "9",
+      "similarity": 1.0,
+      "moved": false,
+      "renumbered": true,
+      "change_ratio": 0.0,
+      "words_inserted": 0,
+      "words_deleted": 0,
+      "numeric_changes": [],
+      "rule_hits": [],
+      "materiality_score": 0.0,
+      "materiality_level": "none",
+      "old_text": "No Licence. Nothing in this Agreement grants either party any licence or right in the other party's intellectual property.",
+      "new_text": "No Licence. Nothing in this Agreement grants either party any licence or right in the other party's intellectual property.",
+      "diff": [
+        {
+          "op": "equal",
+          "text": "No Licence. Nothing in this Agreement grants either party any licence or right in the other party's intellectual property."
+        }
+      ]
+    },
+    {
+      "change_id": "C011",
+      "change_type": "deleted",
+      "label": "§9 (removed) Remedies",
+      "heading": "Remedies",
+      "topic": "remedies",
+      "old_number": "9",
+      "new_number": null,
+      "similarity": 0.0,
+      "moved": false,
+      "renumbered": false,
+      "change_ratio": 1.0,
+      "words_inserted": 0,
+      "words_deleted": 23,
+      "numeric_changes": [],
+      "rule_hits": [
+        {
+          "rule_id": "remedies_removed",
+          "title": "Remedies clause removed",
+          "party_at_risk": "either",
+          "weight": 20,
+          "applied_weight": 20,
+          "evidence": "Remedies / injunctive relief clause deleted"
+        }
+      ],
+      "materiality_score": 40.0,
+      "materiality_level": "high",
+      "old_text": "Remedies. Each party acknowledges that damages may not be an adequate remedy and that the disclosing party is entitled to seek injunctive relief.",
+      "new_text": "",
+      "diff": [
+        {
+          "op": "delete",
+          "text": "Remedies. Each party acknowledges that damages may not be an adequate remedy and that the disclosing party is entitled to seek injunctive relief."
+        }
+      ]
+    },
+    {
+      "change_id": "C012",
+      "change_type": "modified",
+      "label": "§10 Governing Law",
+      "heading": "Governing Law",
+      "topic": "governing_law",
+      "old_number": "10",
+      "new_number": "10",
+      "similarity": 0.8125,
+      "moved": false,
+      "renumbered": false,
+      "change_ratio": 0.2733,
+      "words_inserted": 2,
+      "words_deleted": 4,
+      "numeric_changes": [],
+      "rule_hits": [
+        {
+          "rule_id": "governing_law_changed",
+          "title": "Governing law / forum changed",
+          "party_at_risk": "either",
+          "weight": 35,
+          "applied_weight": 35,
+          "evidence": "Governing law changed: England and Wales -> Singapore"
+        }
+      ],
+      "materiality_score": 48.2,
+      "materiality_level": "high",
+      "old_text": "Governing Law. This Agreement is governed by the laws of England and Wales, and the courts of London shall have exclusive jurisdiction.",
+      "new_text": "Governing Law. This Agreement is governed by the laws of Singapore, and the courts of Singapore shall have exclusive jurisdiction.",
+      "diff": [
+        {
+          "op": "equal",
+          "text": "Governing Law. This Agreement is governed by the laws of "
+        },
+        {
+          "op": "delete",
+          "text": "England and Wales"
+        },
+        {
+          "op": "insert",
+          "text": "Singapore"
+        },
+        {
+          "op": "equal",
+          "text": ", and the courts of "
+        },
+        {
+          "op": "delete",
+          "text": "London"
+        },
+        {
+          "op": "insert",
+          "text": "Singapore"
+        },
+        {
+          "op": "equal",
+          "text": " shall have exclusive jurisdiction."
+        }
+      ]
+    }
+  ],
+  "disclaimer": "Automated review aid. Not legal advice."
+}
